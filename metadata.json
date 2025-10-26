@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Personality Insights AI",
+  "description": "An application based on the book 'Surrounded by Idiots' that classifies people into personality types using the DISC model. It provides AI-driven advice and a chatbot for effective communication, powered by the Google Gemini API.",
+  "requestFramePermissions": []
+}
